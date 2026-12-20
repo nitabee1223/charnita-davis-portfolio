@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo eLearning Module (Placeholder)</title>
+<!--
+  DEMO PLACEHOLDER — this tiny module only exists to show how a published
+  HTML5 course embeds in the portfolio. Replace this whole folder with your
+  published output (e.g., Storyline or Rise "Web" export) and point
+  media.src in data/samples.json / data/projects.json at its index.html
+  (or story.html for Storyline).
+-->
+<style>
+  :root { --paper:#FAF7F2; --sand:#F0E9DF; --ink:#1F1A16; --muted:#5E554C; --accent:#A94A2B; --stone:#D8CDBE; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; background: var(--paper); color: var(--ink); display: flex; flex-direction: column; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: .75rem 1.25rem; background: var(--ink); color: var(--paper); font-size: .9rem; }
+  .badge { border: 1px dashed #E8B9A1; color: #E8B9A1; padding: .15rem .5rem; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
+  main { flex: 1; display: grid; place-items: center; padding: 1.5rem; overflow: auto; }
+  .slide { max-width: 40rem; width: 100%; }
+  .slide[hidden] { display: none; }
+  h1 { font-family: Georgia, serif; font-weight: 400; font-size: clamp(1.5rem, 4vw, 2.4rem); margin: 0 0 .75rem; }
+  p { line-height: 1.6; color: var(--muted); }
+  fieldset { border: 1px solid var(--stone); padding: 1rem; margin: 1rem 0; }
+  legend { font-weight: 600; padding: 0 .4rem; }
+  label { display: block; padding: .5rem; cursor: pointer; }
+  .feedback { min-height: 1.6em; font-weight: 600; }
+  footer { display: flex; align-items: center; gap: 1rem; padding: .75rem 1.25rem; border-top: 1px solid var(--stone); background: var(--sand); }
+  .progress { flex: 1; height: 6px; background: var(--stone); }
+  .progress span { display: block; height: 100%; background: var(--accent); transition: width .3s; }
+  button { font: inherit; font-weight: 600; padding: .6rem 1.1rem; min-height: 44px; border: 1.5px solid var(--ink); background: var(--ink); color: var(--paper); cursor: pointer; }
+  button.secondary { background: transparent; color: var(--ink); }
+  button:disabled { opacity: .4; cursor: not-allowed; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { .progress span { transition: none; } }
+</style>
+</head>
+<body>
+<header><span>Demo Module</span><span class="badge">Placeholder</span></header>
+<main>
+  <section class="slide" aria-labelledby="s1">
+    <h1 id="s1" tabindex="-1">Welcome</h1>
+    <p>This is a placeholder module demonstrating how an HTML5 eLearning course appears inside the portfolio. Replace it with your own published course.</p>
+  </section>
+  <section class="slide" aria-labelledby="s2" hidden>
+    <h1 id="s2" tabindex="-1">Content screen</h1>
+    <p>Published Storyline, Rise, Captivate, or custom HTML courses can be embedded the same way: copy the output folder into <code>assets/elearning/</code> and point the sample's <code>media.src</code> at its launch file.</p>
+  </section>
+  <section class="slide" aria-labelledby="s3" hidden>
+    <h1 id="s3" tabindex="-1">Knowledge check</h1>
+    <fieldset>
+      <legend>Where do published eLearning modules go in this site?</legend>
+      <label><input type="radio" name="q" value="a"> assets/docs/</label>
+      <label><input type="radio" name="q" value="b"> assets/elearning/</label>
+      <label><input type="radio" name="q" value="c"> data/</label>
+    </fieldset>
+    <button type="button" id="check">Submit</button>
+    <p class="feedback" role="status" aria-live="polite"></p>
+  </section>
+</main>
+<footer>
+  <button type="button" class="secondary" id="prev">Back</button>
+  <div class="progress" role="progressbar" aria-label="Module progress" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1"><span style="width:33%"></span></div>
+  <button type="button" id="next">Next</button>
+</footer>
+<script>
+  const slides = [...document.querySelectorAll(".slide")];
+  const prev = document.getElementById("prev"), next = document.getElementById("next");
+  const bar = document.querySelector(".progress"); let i = 0;
+  function show(n, focus) {
+    i = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach((s, k) => s.hidden = k !== i);
+    prev.disabled = i === 0; next.disabled = i === slides.length - 1;
+    bar.setAttribute("aria-valuenow", i + 1);
+    bar.firstElementChild.style.width = ((i + 1) / slides.length * 100) + "%";
+    if (focus) slides[i].querySelector("h1").focus();
+  }
+  prev.onclick = () => show(i - 1, true); next.onclick = () => show(i + 1, true);
+  document.getElementById("check").onclick = () => {
+    const v = document.querySelector("input[name=q]:checked");
+    document.querySelector(".feedback").textContent = !v ? "Choose an answer first."
+      : v.value === "b" ? "Correct — published modules live in assets/elearning/." : "Not quite. Try again.";
+  };
+  show(0);
+</script>
+</body>
+</html>

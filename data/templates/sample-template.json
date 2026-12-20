@@ -1,0 +1,25 @@
+{
+  "id": "new-sample-id",
+  "title": "New Sample Title",
+  "category": "elearning",
+  "summary": "[One- or two-sentence description of this artifact: what it is, who it's for, and what it helps learners do.]",
+  "thumbnail": {
+    "src": "assets/images/samples/elearning.svg",
+    "alt": "Placeholder thumbnail for Software Simulation Module (Demo)"
+  },
+  "tools": [
+    "[Tool]",
+    "[Tool]"
+  ],
+  "media": {
+    "type": "html5",
+    "src": "assets/elearning/demo-module/index.html",
+    "title": "Demo eLearning module",
+    "caption": "Demo module showing how a published HTML5 course embeds. Replace with your own published output folder."
+  },
+  "downloads": [],
+  "relatedProject": null,
+  "notes": [
+    "[Optional: design decisions, context, or what to look for in this sample.]"
+  ]
+}

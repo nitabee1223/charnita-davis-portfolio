@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Headshot placeholder">
+<rect width="800" height="1000" fill="#F0E9DF"/>
+<circle cx="400" cy="400" r="150" fill="#E7D5C6"/><path d="M130 1000 C 150 720 280 620 400 620 C 520 620 650 720 670 1000z" fill="#E7D5C6"/>
+<text x="400" y="440" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="110" fill="#A94A2B">CD</text>
+<text x="400" y="940" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#5E554C">HEADSHOT PLACEHOLDER</text>
+</svg>

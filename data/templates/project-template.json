@@ -1,0 +1,104 @@
+{
+  "id": "new-project-id",
+  "title": "New Project Title",
+  "category": "Performance Improvement",
+  "order": 99,
+  "featured": false,
+  "summary": "[One- or two-sentence summary: the problem, who it was for, and what you designed.]",
+  "thumbnail": {
+    "src": "assets/images/projects/documentation-quality.svg",
+    "alt": "Placeholder image for Improving Case Documentation Quality"
+  },
+  "heroImage": {
+    "src": "assets/images/projects/documentation-quality.svg",
+    "alt": "Placeholder hero image for Improving Case Documentation Quality"
+  },
+  "atAGlance": {
+    "role": "[Your role, e.g., Lead Instructional Designer]",
+    "audience": "[Primary audience]",
+    "timeline": "[Project duration]",
+    "tools": [
+      "[Tool]",
+      "[Tool]",
+      "[Tool]"
+    ],
+    "deliverables": [
+      "[Deliverable]",
+      "[Deliverable]"
+    ]
+  },
+  "overview": [
+    "[Project overview: set the scene in two or three sentences. What was this project and why did it matter?]"
+  ],
+  "challenge": [
+    "[Business challenge: describe the performance problem or business need. What was happening, and what was the impact?]"
+  ],
+  "audience": [
+    "[Audience: who the learners were, their roles, experience level, constraints, and what they needed to be able to do.]"
+  ],
+  "role": [
+    "[My role: what you were responsible for, who you collaborated with (SMEs, stakeholders, developers), and key decisions you owned.]"
+  ],
+  "tools": [
+    "[Tool]",
+    "[Tool]",
+    "[Tool]"
+  ],
+  "process": [
+    {
+      "phase": "[Phase name, e.g., Analysis]",
+      "description": "[What you did in this phase and why.]"
+    },
+    {
+      "phase": "[Phase name, e.g., Design]",
+      "description": "[What you did in this phase and why.]"
+    },
+    {
+      "phase": "[Phase name, e.g., Development]",
+      "description": "[What you did in this phase and why.]"
+    },
+    {
+      "phase": "[Phase name, e.g., Implementation & Evaluation]",
+      "description": "[What you did in this phase and why.]"
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "[Deliverable name]",
+      "description": "[Short description of the deliverable.]",
+      "sampleId": "job-aid-placeholder"
+    },
+    {
+      "title": "[Deliverable name]",
+      "description": "[Short description of the deliverable.]",
+      "sampleId": null
+    }
+  ],
+  "media": [
+    {
+      "type": "image",
+      "images": [
+        {
+          "src": "assets/images/projects/your-image.jpg",
+          "alt": "Describe the image",
+          "caption": "Optional caption"
+        }
+      ]
+    }
+  ],
+  "results": {
+    "summary": [
+      "[Results: describe the outcomes you can verify. Leave this section as-is, or remove the metrics list, if results are not yet available.]"
+    ],
+    "metrics": [
+      {
+        "value": "[Metric]",
+        "label": "[What it measured]"
+      },
+      {
+        "value": "[Metric]",
+        "label": "[What it measured]"
+      }
+    ]
+  }
+}

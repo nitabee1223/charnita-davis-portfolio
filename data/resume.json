@@ -1,0 +1,70 @@
+{
+  "summary": [
+    "[Professional summary: two or three sentences describing your focus, strengths, and the kinds of roles you're pursuing.]"
+  ],
+  "experience": [
+    {
+      "title": "[Job Title]",
+      "organization": "[Organization]",
+      "location": "[City, State or Remote]",
+      "dates": "[Start – End]",
+      "highlights": [
+        "[Responsibility or accomplishment you can verify]",
+        "[Responsibility or accomplishment you can verify]",
+        "[Responsibility or accomplishment you can verify]"
+      ]
+    },
+    {
+      "title": "[Job Title]",
+      "organization": "[Organization]",
+      "location": "[City, State or Remote]",
+      "dates": "[Start – End]",
+      "highlights": [
+        "[Responsibility or accomplishment you can verify]",
+        "[Responsibility or accomplishment you can verify]"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "credential": "[Degree or Program]",
+      "institution": "[Institution]",
+      "dates": "[Year]",
+      "details": "[Optional: concentration, honors]"
+    }
+  ],
+  "certifications": [
+    {
+      "credential": "[Certification]",
+      "institution": "[Issuing organization]",
+      "dates": "[Year]",
+      "details": ""
+    }
+  ],
+  "skills": [
+    {
+      "group": "Instructional Design",
+      "items": [
+        "[Skill]",
+        "[Skill]",
+        "[Skill]"
+      ]
+    },
+    {
+      "group": "Tools & Technology",
+      "items": [
+        "[Tool]",
+        "[Tool]",
+        "[Tool]"
+      ]
+    },
+    {
+      "group": "Professional",
+      "items": [
+        "[Skill]",
+        "[Skill]",
+        "[Skill]"
+      ]
+    }
+  ]
+}

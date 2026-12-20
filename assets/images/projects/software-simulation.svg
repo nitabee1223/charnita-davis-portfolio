@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Software simulation">
+<rect width="1600" height="1000" fill="#F0E9DF"/>
+
+  <rect x="260" y="150" width="1080" height="660" fill="#FAF7F2" stroke="#1F1A16" stroke-width="2"/>
+  <rect x="260" y="150" width="1080" height="56" fill="#1F1A16"/>
+  <circle cx="300" cy="178" r="9" fill="#FAF7F2" fill-opacity=".5"/><circle cx="334" cy="178" r="9" fill="#FAF7F2" fill-opacity=".5"/><circle cx="368" cy="178" r="9" fill="#FAF7F2" fill-opacity=".5"/>
+  <rect x="300" y="250" width="260" height="520" fill="#F0E9DF"/>
+  <rect x="600" y="260" width="600" height="22" fill="#D8CDBE"/><rect x="600" y="320" width="440" height="22" fill="#D8CDBE"/><rect x="600" y="380" width="600" height="22" fill="#D8CDBE"/><rect x="600" y="440" width="440" height="22" fill="#D8CDBE"/><rect x="600" y="500" width="600" height="22" fill="#D8CDBE"/><rect x="600" y="560" width="440" height="22" fill="#D8CDBE"/>
+  <rect x="600" y="660" width="220" height="64" fill="#A94A2B"/>
+  <path d="M790 690 l0 110 l28 -26 l22 48 l18 -8 l-22 -48 l38 -4z" fill="#1F1A16" stroke="#FAF7F2" stroke-width="4"/>
+<text x="800" y="820" text-anchor="middle" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="25" letter-spacing="3" font-weight="700" fill="#5E554C">PLACEHOLDER IMAGE · SOFTWARE SIMULATION</text></svg>

@@ -1,0 +1,201 @@
+{
+  "categories": [
+    {
+      "id": "elearning",
+      "label": "eLearning"
+    },
+    {
+      "id": "job-aid",
+      "label": "Job Aids"
+    },
+    {
+      "id": "storyboard",
+      "label": "Storyboards"
+    },
+    {
+      "id": "facilitator-guide",
+      "label": "Facilitator Guides"
+    },
+    {
+      "id": "video",
+      "label": "Videos"
+    },
+    {
+      "id": "assessment",
+      "label": "Assessments"
+    }
+  ],
+  "samples": [
+    {
+      "id": "elearning-demo",
+      "title": "Software Simulation Module (Demo)",
+      "category": "elearning",
+      "summary": "[One- or two-sentence description of this artifact: what it is, who it's for, and what it helps learners do.]",
+      "thumbnail": {
+        "src": "assets/images/samples/elearning.svg",
+        "alt": "Placeholder thumbnail for Software Simulation Module (Demo)"
+      },
+      "tools": [
+        "[Tool]",
+        "[Tool]"
+      ],
+      "media": {
+        "type": "html5",
+        "src": "assets/elearning/demo-module/index.html",
+        "title": "Demo eLearning module",
+        "caption": "Demo module showing how a published HTML5 course embeds. Replace with your own published output folder."
+      },
+      "downloads": [],
+      "relatedProject": "customer-support-simulation",
+      "notes": [
+        "[Optional: design decisions, context, or what to look for in this sample.]"
+      ]
+    },
+    {
+      "id": "job-aid-placeholder",
+      "title": "[Job Aid Title]",
+      "category": "job-aid",
+      "summary": "[One- or two-sentence description of this artifact: what it is, who it's for, and what it helps learners do.]",
+      "thumbnail": {
+        "src": "assets/images/samples/job-aid.svg",
+        "alt": "Placeholder thumbnail for [Job Aid Title]"
+      },
+      "tools": [
+        "[Tool]",
+        "[Tool]"
+      ],
+      "media": {
+        "type": "pdf",
+        "src": "",
+        "title": "Job aid PDF"
+      },
+      "downloads": [
+        {
+          "label": "[Job aid title] (PDF)",
+          "src": "",
+          "format": "PDF",
+          "size": "[size]"
+        }
+      ],
+      "relatedProject": "case-documentation-quality",
+      "notes": [
+        "[Optional: design decisions, context, or what to look for in this sample.]"
+      ]
+    },
+    {
+      "id": "storyboard-placeholder",
+      "title": "[Storyboard Title]",
+      "category": "storyboard",
+      "summary": "[One- or two-sentence description of this artifact: what it is, who it's for, and what it helps learners do.]",
+      "thumbnail": {
+        "src": "assets/images/samples/storyboard.svg",
+        "alt": "Placeholder thumbnail for [Storyboard Title]"
+      },
+      "tools": [
+        "[Tool]",
+        "[Tool]"
+      ],
+      "media": {
+        "type": "image",
+        "images": [
+          {
+            "src": "",
+            "alt": "[Describe storyboard page 1]",
+            "caption": "[Page caption]"
+          },
+          {
+            "src": "",
+            "alt": "[Describe storyboard page 2]",
+            "caption": "[Page caption]"
+          }
+        ]
+      },
+      "downloads": [],
+      "relatedProject": null,
+      "notes": [
+        "[Optional: design decisions, context, or what to look for in this sample.]"
+      ]
+    },
+    {
+      "id": "facilitator-guide-placeholder",
+      "title": "[Facilitator Guide Title]",
+      "category": "facilitator-guide",
+      "summary": "[One- or two-sentence description of this artifact: what it is, who it's for, and what it helps learners do.]",
+      "thumbnail": {
+        "src": "assets/images/samples/facilitator-guide.svg",
+        "alt": "Placeholder thumbnail for [Facilitator Guide Title]"
+      },
+      "tools": [
+        "[Tool]",
+        "[Tool]"
+      ],
+      "media": {
+        "type": "pdf",
+        "src": "",
+        "title": "Facilitator guide PDF"
+      },
+      "downloads": [
+        {
+          "label": "[Facilitator guide] (PDF)",
+          "src": "",
+          "format": "PDF",
+          "size": "[size]"
+        }
+      ],
+      "relatedProject": "new-hire-onboarding",
+      "notes": [
+        "[Optional: design decisions, context, or what to look for in this sample.]"
+      ]
+    },
+    {
+      "id": "video-placeholder",
+      "title": "[Instructional Video Title]",
+      "category": "video",
+      "summary": "[One- or two-sentence description of this artifact: what it is, who it's for, and what it helps learners do.]",
+      "thumbnail": {
+        "src": "assets/images/samples/video.svg",
+        "alt": "Placeholder thumbnail for [Instructional Video Title]"
+      },
+      "tools": [
+        "[Tool]",
+        "[Tool]"
+      ],
+      "media": {
+        "type": "video",
+        "src": "",
+        "poster": "",
+        "captions": "",
+        "title": "Instructional video"
+      },
+      "downloads": [],
+      "relatedProject": "words-matter",
+      "notes": [
+        "[Optional: design decisions, context, or what to look for in this sample.]"
+      ]
+    },
+    {
+      "id": "assessment-placeholder",
+      "title": "[Assessment Title]",
+      "category": "assessment",
+      "summary": "[One- or two-sentence description of this artifact: what it is, who it's for, and what it helps learners do.]",
+      "thumbnail": {
+        "src": "assets/images/samples/assessment.svg",
+        "alt": "Placeholder thumbnail for [Assessment Title]"
+      },
+      "tools": [
+        "[Tool]",
+        "[Tool]"
+      ],
+      "media": {
+        "type": "pdf",
+        "src": "",
+        "title": "Assessment PDF"
+      },
+      "downloads": [],
+      "relatedProject": "operational-performance",
+      "notes": [
+        "[Optional: design decisions, context, or what to look for in this sample.]"
+      ]
+    }
+  ]
+}

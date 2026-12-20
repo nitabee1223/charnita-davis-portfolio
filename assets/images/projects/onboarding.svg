@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="New-hire onboarding">
+<rect width="1600" height="1000" fill="#F0E9DF"/>
+
+  <rect x="0" y="0" width="1600" height="1000" fill="#F0E9DF"/>
+  <rect x="200" y="640" width="230" height="120" fill="#D8CDBE"/><rect x="430" y="530" width="230" height="230" fill="#E7D5C6"/><rect x="660" y="420" width="230" height="340" fill="#C9B9A6"/><rect x="890" y="310" width="230" height="450" fill="#A94A2B"/><rect x="1120" y="200" width="230" height="560" fill="#3E4A3D"/>
+  <circle cx="1370" cy="180" r="60" fill="none" stroke="#1F1A16" stroke-width="2"/>
+<text x="800" y="820" text-anchor="middle" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="25" letter-spacing="3" font-weight="700" fill="#5E554C">PLACEHOLDER IMAGE · NEW-HIRE ONBOARDING</text></svg>

@@ -1,0 +1,476 @@
+{
+  "projects": [
+    {
+      "id": "case-documentation-quality",
+      "title": "Improving Case Documentation Quality",
+      "category": "Performance Improvement",
+      "order": 1,
+      "featured": true,
+      "summary": "[One- or two-sentence summary: the problem, who it was for, and what you designed.]",
+      "thumbnail": {
+        "src": "assets/images/projects/documentation-quality.svg",
+        "alt": "Placeholder image for Improving Case Documentation Quality"
+      },
+      "heroImage": {
+        "src": "assets/images/projects/documentation-quality.svg",
+        "alt": "Placeholder hero image for Improving Case Documentation Quality"
+      },
+      "atAGlance": {
+        "role": "[Your role, e.g., Lead Instructional Designer]",
+        "audience": "[Primary audience]",
+        "timeline": "[Project duration]",
+        "tools": [
+          "[Tool]",
+          "[Tool]",
+          "[Tool]"
+        ],
+        "deliverables": [
+          "[Deliverable]",
+          "[Deliverable]"
+        ]
+      },
+      "overview": [
+        "[Project overview: set the scene in two or three sentences. What was this project and why did it matter?]"
+      ],
+      "challenge": [
+        "[Business challenge: describe the performance problem or business need. What was happening, and what was the impact?]"
+      ],
+      "audience": [
+        "[Audience: who the learners were, their roles, experience level, constraints, and what they needed to be able to do.]"
+      ],
+      "role": [
+        "[My role: what you were responsible for, who you collaborated with (SMEs, stakeholders, developers), and key decisions you owned.]"
+      ],
+      "tools": [
+        "[Tool]",
+        "[Tool]",
+        "[Tool]"
+      ],
+      "process": [
+        {
+          "phase": "[Phase name, e.g., Analysis]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Design]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Development]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Implementation & Evaluation]",
+          "description": "[What you did in this phase and why.]"
+        }
+      ],
+      "deliverables": [
+        {
+          "title": "[Deliverable name]",
+          "description": "[Short description of the deliverable.]",
+          "sampleId": "job-aid-placeholder"
+        },
+        {
+          "title": "[Deliverable name]",
+          "description": "[Short description of the deliverable.]",
+          "sampleId": null
+        }
+      ],
+      "media": [],
+      "results": {
+        "summary": [
+          "[Results: describe the outcomes you can verify. Leave this section as-is, or remove the metrics list, if results are not yet available.]"
+        ],
+        "metrics": [
+          {
+            "value": "[Metric]",
+            "label": "[What it measured]"
+          },
+          {
+            "value": "[Metric]",
+            "label": "[What it measured]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "new-hire-onboarding",
+      "title": "New-Hire Onboarding and Training",
+      "category": "Onboarding",
+      "order": 2,
+      "featured": true,
+      "summary": "[One- or two-sentence summary: the problem, who it was for, and what you designed.]",
+      "thumbnail": {
+        "src": "assets/images/projects/onboarding.svg",
+        "alt": "Placeholder image for New-Hire Onboarding and Training"
+      },
+      "heroImage": {
+        "src": "assets/images/projects/onboarding.svg",
+        "alt": "Placeholder hero image for New-Hire Onboarding and Training"
+      },
+      "atAGlance": {
+        "role": "[Your role, e.g., Lead Instructional Designer]",
+        "audience": "[Primary audience]",
+        "timeline": "[Project duration]",
+        "tools": [
+          "[Tool]",
+          "[Tool]",
+          "[Tool]"
+        ],
+        "deliverables": [
+          "[Deliverable]",
+          "[Deliverable]"
+        ]
+      },
+      "overview": [
+        "[Project overview: set the scene in two or three sentences. What was this project and why did it matter?]"
+      ],
+      "challenge": [
+        "[Business challenge: describe the performance problem or business need. What was happening, and what was the impact?]"
+      ],
+      "audience": [
+        "[Audience: who the learners were, their roles, experience level, constraints, and what they needed to be able to do.]"
+      ],
+      "role": [
+        "[My role: what you were responsible for, who you collaborated with (SMEs, stakeholders, developers), and key decisions you owned.]"
+      ],
+      "tools": [
+        "[Tool]",
+        "[Tool]",
+        "[Tool]"
+      ],
+      "process": [
+        {
+          "phase": "[Phase name, e.g., Analysis]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Design]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Development]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Implementation & Evaluation]",
+          "description": "[What you did in this phase and why.]"
+        }
+      ],
+      "deliverables": [
+        {
+          "title": "[Deliverable name]",
+          "description": "[Short description of the deliverable.]",
+          "sampleId": "facilitator-guide-placeholder"
+        },
+        {
+          "title": "[Deliverable name]",
+          "description": "[Short description of the deliverable.]",
+          "sampleId": null
+        }
+      ],
+      "media": [],
+      "results": {
+        "summary": [
+          "[Results: describe the outcomes you can verify. Leave this section as-is, or remove the metrics list, if results are not yet available.]"
+        ],
+        "metrics": [
+          {
+            "value": "[Metric]",
+            "label": "[What it measured]"
+          },
+          {
+            "value": "[Metric]",
+            "label": "[What it measured]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "operational-performance",
+      "title": "Driving Operational Performance Through Learning",
+      "category": "Performance Improvement",
+      "order": 3,
+      "featured": true,
+      "summary": "[One- or two-sentence summary: the problem, who it was for, and what you designed.]",
+      "thumbnail": {
+        "src": "assets/images/projects/operational-performance.svg",
+        "alt": "Placeholder image for Driving Operational Performance Through Learning"
+      },
+      "heroImage": {
+        "src": "assets/images/projects/operational-performance.svg",
+        "alt": "Placeholder hero image for Driving Operational Performance Through Learning"
+      },
+      "atAGlance": {
+        "role": "[Your role, e.g., Lead Instructional Designer]",
+        "audience": "[Primary audience]",
+        "timeline": "[Project duration]",
+        "tools": [
+          "[Tool]",
+          "[Tool]",
+          "[Tool]"
+        ],
+        "deliverables": [
+          "[Deliverable]",
+          "[Deliverable]"
+        ]
+      },
+      "overview": [
+        "[Project overview: set the scene in two or three sentences. What was this project and why did it matter?]"
+      ],
+      "challenge": [
+        "[Business challenge: describe the performance problem or business need. What was happening, and what was the impact?]"
+      ],
+      "audience": [
+        "[Audience: who the learners were, their roles, experience level, constraints, and what they needed to be able to do.]"
+      ],
+      "role": [
+        "[My role: what you were responsible for, who you collaborated with (SMEs, stakeholders, developers), and key decisions you owned.]"
+      ],
+      "tools": [
+        "[Tool]",
+        "[Tool]",
+        "[Tool]"
+      ],
+      "process": [
+        {
+          "phase": "[Phase name, e.g., Analysis]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Design]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Development]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Implementation & Evaluation]",
+          "description": "[What you did in this phase and why.]"
+        }
+      ],
+      "deliverables": [
+        {
+          "title": "[Deliverable name]",
+          "description": "[Short description of the deliverable.]",
+          "sampleId": "assessment-placeholder"
+        },
+        {
+          "title": "[Deliverable name]",
+          "description": "[Short description of the deliverable.]",
+          "sampleId": null
+        }
+      ],
+      "media": [],
+      "results": {
+        "summary": [
+          "[Results: describe the outcomes you can verify. Leave this section as-is, or remove the metrics list, if results are not yet available.]"
+        ],
+        "metrics": [
+          {
+            "value": "[Metric]",
+            "label": "[What it measured]"
+          },
+          {
+            "value": "[Metric]",
+            "label": "[What it measured]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "words-matter",
+      "title": "Words Matter: Communicating with Empathy",
+      "category": "Communication Skills",
+      "order": 4,
+      "featured": false,
+      "summary": "[One- or two-sentence summary: the problem, who it was for, and what you designed.]",
+      "thumbnail": {
+        "src": "assets/images/projects/words-matter.svg",
+        "alt": "Placeholder image for Words Matter: Communicating with Empathy"
+      },
+      "heroImage": {
+        "src": "assets/images/projects/words-matter.svg",
+        "alt": "Placeholder hero image for Words Matter: Communicating with Empathy"
+      },
+      "atAGlance": {
+        "role": "[Your role, e.g., Lead Instructional Designer]",
+        "audience": "[Primary audience]",
+        "timeline": "[Project duration]",
+        "tools": [
+          "[Tool]",
+          "[Tool]",
+          "[Tool]"
+        ],
+        "deliverables": [
+          "[Deliverable]",
+          "[Deliverable]"
+        ]
+      },
+      "overview": [
+        "[Project overview: set the scene in two or three sentences. What was this project and why did it matter?]"
+      ],
+      "challenge": [
+        "[Business challenge: describe the performance problem or business need. What was happening, and what was the impact?]"
+      ],
+      "audience": [
+        "[Audience: who the learners were, their roles, experience level, constraints, and what they needed to be able to do.]"
+      ],
+      "role": [
+        "[My role: what you were responsible for, who you collaborated with (SMEs, stakeholders, developers), and key decisions you owned.]"
+      ],
+      "tools": [
+        "[Tool]",
+        "[Tool]",
+        "[Tool]"
+      ],
+      "process": [
+        {
+          "phase": "[Phase name, e.g., Analysis]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Design]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Development]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Implementation & Evaluation]",
+          "description": "[What you did in this phase and why.]"
+        }
+      ],
+      "deliverables": [
+        {
+          "title": "[Deliverable name]",
+          "description": "[Short description of the deliverable.]",
+          "sampleId": "video-placeholder"
+        },
+        {
+          "title": "[Deliverable name]",
+          "description": "[Short description of the deliverable.]",
+          "sampleId": null
+        }
+      ],
+      "media": [],
+      "results": {
+        "summary": [
+          "[Results: describe the outcomes you can verify. Leave this section as-is, or remove the metrics list, if results are not yet available.]"
+        ],
+        "metrics": [
+          {
+            "value": "[Metric]",
+            "label": "[What it measured]"
+          },
+          {
+            "value": "[Metric]",
+            "label": "[What it measured]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "customer-support-simulation",
+      "title": "Customer Support Software Simulation",
+      "category": "Software Simulation",
+      "order": 5,
+      "featured": false,
+      "summary": "[One- or two-sentence summary: the problem, who it was for, and what you designed.]",
+      "thumbnail": {
+        "src": "assets/images/projects/software-simulation.svg",
+        "alt": "Placeholder image for Customer Support Software Simulation"
+      },
+      "heroImage": {
+        "src": "assets/images/projects/software-simulation.svg",
+        "alt": "Placeholder hero image for Customer Support Software Simulation"
+      },
+      "atAGlance": {
+        "role": "[Your role, e.g., Lead Instructional Designer]",
+        "audience": "[Primary audience]",
+        "timeline": "[Project duration]",
+        "tools": [
+          "[Tool]",
+          "[Tool]",
+          "[Tool]"
+        ],
+        "deliverables": [
+          "[Deliverable]",
+          "[Deliverable]"
+        ]
+      },
+      "overview": [
+        "[Project overview: set the scene in two or three sentences. What was this project and why did it matter?]"
+      ],
+      "challenge": [
+        "[Business challenge: describe the performance problem or business need. What was happening, and what was the impact?]"
+      ],
+      "audience": [
+        "[Audience: who the learners were, their roles, experience level, constraints, and what they needed to be able to do.]"
+      ],
+      "role": [
+        "[My role: what you were responsible for, who you collaborated with (SMEs, stakeholders, developers), and key decisions you owned.]"
+      ],
+      "tools": [
+        "[Tool]",
+        "[Tool]",
+        "[Tool]"
+      ],
+      "process": [
+        {
+          "phase": "[Phase name, e.g., Analysis]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Design]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Development]",
+          "description": "[What you did in this phase and why.]"
+        },
+        {
+          "phase": "[Phase name, e.g., Implementation & Evaluation]",
+          "description": "[What you did in this phase and why.]"
+        }
+      ],
+      "deliverables": [
+        {
+          "title": "[Deliverable name]",
+          "description": "[Short description of the deliverable.]",
+          "sampleId": "elearning-demo"
+        },
+        {
+          "title": "[Deliverable name]",
+          "description": "[Short description of the deliverable.]",
+          "sampleId": null
+        }
+      ],
+      "media": [
+        {
+          "type": "html5",
+          "src": "assets/elearning/demo-module/index.html",
+          "title": "Demo placeholder module",
+          "caption": "[Caption: replace this demo with your published eLearning module.]"
+        }
+      ],
+      "results": {
+        "summary": [
+          "[Results: describe the outcomes you can verify. Leave this section as-is, or remove the metrics list, if results are not yet available.]"
+        ],
+        "metrics": [
+          {
+            "value": "[Metric]",
+            "label": "[What it measured]"
+          },
+          {
+            "value": "[Metric]",
+            "label": "[What it measured]"
+          }
+        ]
+      }
+    }
+  ]
+}

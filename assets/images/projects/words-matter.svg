@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Communicating with empathy">
+<rect width="1600" height="1000" fill="#F0E9DF"/>
+
+  <path d="M260 260 h620 a60 60 0 0 1 60 60 v240 a60 60 0 0 1 -60 60 h-420 l-120 100 v-100 h-80 a60 60 0 0 1 -60 -60 v-240 a60 60 0 0 1 60 -60z" fill="#A94A2B"/>
+  <path d="M760 420 h560 a60 60 0 0 1 60 60 v220 a60 60 0 0 1 -60 60 h-60 v90 l-110 -90 h-390 a60 60 0 0 1 -60 -60 v-220 a60 60 0 0 1 60 -60z" fill="#FAF7F2" stroke="#1F1A16" stroke-width="2"/>
+  <text x="470" y="470" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="150" fill="#FAF7F2">“</text>
+<text x="800" y="820" text-anchor="middle" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="25" letter-spacing="3" font-weight="700" fill="#5E554C">PLACEHOLDER IMAGE · COMMUNICATING WITH EMPATHY</text></svg>
